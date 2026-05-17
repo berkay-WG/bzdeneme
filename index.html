@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Storage DApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sayı Depolama Kontratı</h1>
+            <button id="connectWalletBtn" class="btn-primary">MetaMask Bağla</button>
+            <p id="walletStatus">Cüzdan Bağlı Değil</p>
+        </header>
+
+        <main>
+            <!-- Sadece Kontrat Sahibinin Kullanabileceği Alan -->
+            <section class="card admin-section">
+                <h2>Sayı Ekle (Sadece Yetkili)</h2>
+                <div class="input-group">
+                    <input type="number" id="numberInput" placeholder="Bir sayı girin...">
+                    <button id="storeBtn" class="btn-action">Sisteme Kaydet</button>
+                </div>
+                <p id="storeStatus" class="status-msg"></p>
+            </section>
+
+            <!-- Herkesin Görebileceği Okuma Alanı -->
+            <section class="card public-section">
+                <h2>Verileri Oku (Herkese Açık)</h2>
+                
+                <div class="action-row">
+                    <button id="retrieveBtn" class="btn-secondary">Tüm Sayıları Getir</button>
+                    <p id="allNumbersDisplay" class="result-text">Henüz veri çekilmedi.</p>
+                </div>
+
+                <div class="action-row">
+                    <button id="getLengthBtn" class="btn-secondary">Toplam Kayıt Sayısı</button>
+                    <p id="lengthDisplay" class="result-text">-</p>
+                </div>
+
+                <div class="action-row input-group">
+                    <input type="number" id="indexInput" placeholder="İndeks (Örn: 0)">
+                    <button id="getByIndexBtn" class="btn-secondary">İndekse Göre Getir</button>
+                </div>
+                <p id="singleNumberDisplay" class="result-text">-</p>
+            </section>
+        </main>
+    </div>
+
+    <!-- Ethers.js kütüphanesi -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/5.7.2/ethers.umd.min.js"></script>
+    <!-- Javascript dosyamız (ABI ve Adres geldikten sonra bunu yazacağız) -->
+    <script src="app.js"></script>
+</body>
+</html>

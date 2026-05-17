@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+#walletStatus {
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #7f8c8d;
+    word-break: break-all;
+}
+
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+.admin-section {
+    border-left: 5px solid #e74c3c;
+}
+
+.public-section {
+    border-left: 5px solid #3498db;
+}
+
+h2 {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+input[type="number"] {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    outline: none;
+    transition: border 0.3s;
+}
+
+input[type="number"]:focus {
+    border-color: #3498db;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1em;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.btn-primary {
+    background-color: #f6851b; /* MetaMask turuncusu */
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #e27618;
+}
+
+.btn-action {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.btn-action:hover {
+    background-color: #c0392b;
+}
+
+.btn-secondary {
+    background-color: #3498db;
+    color: white;
+    width: 100%;
+}
+
+.btn-secondary:hover {
+    background-color: #2980b9;
+}
+
+.action-row {
+    margin-bottom: 20px;
+}
+
+.result-text {
+    margin-top: 8px;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    font-family: monospace;
+    color: #555;
+    min-height: 40px;
+}
+
+.status-msg {
+    font-size: 0.9em;
+    margin-top: 10px;
+    color: #e74c3c;
+}
